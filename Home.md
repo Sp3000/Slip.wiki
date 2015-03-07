@@ -23,7 +23,7 @@ The following features are the same as normal regexes:
 
 The following are different from regexes:
   * Turn left/turn right 90 degrees `<>`
-  * `^0 ^1 ^2 ... ^7`: set match pointer direction to N, NE, E, SE ... (going clockwise) respectively
+  * `^0 ^1 ^2 ... ^7`: set match pointer direction to N, NE, E, SE ... (going clockwise) respectively. `^8` is a shortcut for `(^0|^1|^2|^3|^4|^5|^6|^7)`, while `^9` is a shortcut for `(^0|^2|^4|^6)`.
   * Slip left/slip right `/\`, moving orthongally to the current direction
   * Length assert `(?_(<group_num>) <regex> )`: only match `<regex>` if it's the same length as group `<group_num>`
   * Stationary group `(?| <regex> )`: match regex, but reset position after the match (like a lookahead, but matching)
