@@ -17,6 +17,7 @@ The following features are the same as normal regexes:
   * Concatenation `abc`
   * Alternation `a|b|c`
   * Groups `(abc)`
+  * `*+?` quantifiers
   * Case insensitivity flag
 
 The following are different from regexes:
