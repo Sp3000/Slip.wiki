@@ -37,3 +37,4 @@ The following are different from regexes:
   * Make `(?_() ... )` not auto-group somehow
   * Backreferences
   * `(?(<group num>) <yes regex> | <no regex> )`
+  * Flag to toggle traversal into empty territory for non-rectangular
