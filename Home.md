@@ -1,0 +1,31 @@
+# Introduction
+
+Slip is based on regexes, and is designed to be easy to use. Unfortunately it's very buggy right now though (new language, what can you do?)
+
+# Running instructions
+
+  py -3 regex.txt input.txt <flags>
+
+Replace `py -3` with `python` or similar, depending on your installation.
+
+Flags can be one of:
+* `i`: Case insensitive mode
+
+# Features (implemented)
+
+The following features are the same as normal regexes:
+  * Concatenation `abc`
+  * Alternation `a|b|c`
+  * Groups `(abc)`
+  * Case insensitivity flag
+
+The following are different from regexes:
+  * Turn left/turn right 90 degrees `<>`
+  * Slip left/slip right `/\`, moving orthongally to the current direction
+  * Length check `(?_(<group_num>) <regex> )`: only match `<regex>` if it's the same length as group `<group_num>`
+  * Stationary group `(?| <regex> )`: match regex, but reset position after the match (like a lookahead, but matching)
+
+# Features (planned)
+  * Character classes
+  * Lookaheads/negated lookaheads (but not lookbehinds)
+  * More efficient code!
