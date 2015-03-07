@@ -19,6 +19,7 @@ The following features are the same as normal regexes:
   * Groups `(abc)`
   * `*+?` quantifiers
   * Case insensitivity flag
+  * Character classes (partially - no ranges, and metachars still need to be escaped)
 
 The following are different from regexes:
   * Turn left/turn right 90 degrees `<>`
@@ -28,7 +29,7 @@ The following are different from regexes:
   * Stationary group `(?| <regex> )`: match regex, but reset position after the match (like a lookahead, but matching)
 
 # Features (planned)
-  * Character classes
+  * Negated character classes
   * Lookaheads/negated lookaheads (but not lookbehinds)
   * Repetition `X{2,32}`
   * More efficient code!
