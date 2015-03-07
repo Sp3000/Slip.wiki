@@ -4,7 +4,7 @@ Slip is based on regexes, and is designed to be easy to use. Unfortunately it's 
 
 # Running instructions
 
-  py -3 regex.txt input.txt <flags>
+    py -3 regex.txt input.txt <flags>
 
 Replace `py -3` with `python` or similar, depending on your installation.
 
