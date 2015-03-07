@@ -28,4 +28,5 @@ The following are different from regexes:
 # Features (planned)
   * Character classes
   * Lookaheads/negated lookaheads (but not lookbehinds)
+  * Repetition `X{2,32}`
   * More efficient code!
