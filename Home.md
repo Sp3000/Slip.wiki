@@ -24,7 +24,7 @@ The following are different from regexes:
   * Turn left/turn right 90 degrees `<>`
   * `^0 ^1 ^2 ... ^7`: set match pointer direction to N, NE, E, SE ... (going clockwise) respectively
   * Slip left/slip right `/\`, moving orthongally to the current direction
-  * Length check `(?_(<group_num>) <regex> )`: only match `<regex>` if it's the same length as group `<group_num>`
+  * Length assert `(?_(<group_num>) <regex> )`: only match `<regex>` if it's the same length as group `<group_num>`
   * Stationary group `(?| <regex> )`: match regex, but reset position after the match (like a lookahead, but matching)
 
 # Features (planned)
