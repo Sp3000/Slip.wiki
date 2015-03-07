@@ -32,3 +32,4 @@ The following are different from regexes:
   * Lookaheads/negated lookaheads (but not lookbehinds)
   * Repetition `X{2,32}`
   * More efficient code!
+  * Make `(?_() ... )` not auto-group somehow
