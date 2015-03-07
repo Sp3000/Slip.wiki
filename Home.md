@@ -33,3 +33,5 @@ The following are different from regexes:
   * Repetition `X{2,32}`
   * More efficient code!
   * Make `(?_() ... )` not auto-group somehow
+  * Backreferences
+  * `(?(<group num>) <yes regex> | <no regex> )`
