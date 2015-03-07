@@ -29,6 +29,7 @@ The following are different from regexes:
   * Stationary group `(?| <regex> )`: match regex, but reset position after the match (like a lookahead, but matching)
 
 # Features (planned)
+  * Anchors
   * Lookaheads/negated lookaheads (but not lookbehinds)
   * Repetition `X{2,32}`
   * More efficient code!
