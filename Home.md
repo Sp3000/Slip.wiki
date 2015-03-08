@@ -37,10 +37,13 @@ The following are different from regexes:
   * Stationary group `(?| <regex> )`: match regex, but reset position after the match (like a lookahead, but matching)
 
 # Features (planned)
-  * A "don't move" command
   * Lookaheads/negated lookaheads (but not lookbehinds)
   * More efficient code!
   * Make `(?_() ... )` not auto-group somehow
   * Backreferences
   * `(?(<group num>) <yes regex> | <no regex> )`
   * Flag to toggle traversal into empty territory for non-rectangular
+
+# Design questions
+  * Should `#` set or toggle the no-move flag?
+  * Should group capturing behaviour be changed somehow to accomodate for L-bends?
