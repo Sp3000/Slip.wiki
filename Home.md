@@ -46,7 +46,8 @@ The following are different from regexes:
   * Flag to toggle traversal into empty territory for non-rectangular
   * Non-greedy matching `*?`, `+?`, `{m,n}?`
   * Match but don't print group
-  * Custom direction
+  * Custom directions
+  * Flood fill?
 
 # Design questions
   * Should `#` set or toggle the no-move flag?
