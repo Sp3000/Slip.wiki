@@ -22,6 +22,7 @@ The following features are the same as normal regexes:
   * Concatenation `abc`
   * Alternation `a|b|c`
   * Groups `(abc)`
+  * Non-capturing groups `(?:abc)` (partially - these still increment the group numbering)
   * `*+?` and `{n}` quantifiers
   * Case insensitivity flag
   * Character classes and negated character classes (partially - no ranges, and metachars still need to be escaped)
