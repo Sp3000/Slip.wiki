@@ -1,6 +1,6 @@
 # Movement
 
-Slip starts out in the top left (`(0, 0)`) and is initially facing rightward with the no-move modifier enabled. The no-move modifier ensures the current square is matched first before moving, and in the future can be toggled with the `#` instruction.
+Slip starts out in the top left `(0, 0)` and is initially facing rightward with the no-move modifier enabled. The no-move modifier ensures the current square is matched first before moving, and in the future can be toggled with the `#` instruction.
 
 # Match modes
 
