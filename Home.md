@@ -38,6 +38,7 @@ The following are different from regexes:
   * `!` matches a single char but doesn't display
 
 # Features (planned)
+  * Fix literals/character classes
   * Lookaheads/negated lookaheads (but not lookbehinds)
   * More efficient code!
   * Make `(?_() ... )` not auto-group somehow
