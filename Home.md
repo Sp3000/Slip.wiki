@@ -2,6 +2,10 @@
 
 Slip is based on regexes, and is designed to be easy to use. Unfortunately it's very buggy right now though (new language, what can you do?)
 
+# Mechanics and details
+
+*See [Mechanics and details](https://github.com/Sp3000/Slip/wiki/Mechanics-and-details)*
+
 # Running instructions
 
     py -3 regex.txt input.txt <flags>
