@@ -49,6 +49,7 @@ The following are different from regexes:
   * Match but don't print group
   * Custom directions
   * Flood fill?
+  * `(?<num>)` and `(?R)`
 
 # Design questions
   * Should `#` set or toggle the no-move flag?
