@@ -22,7 +22,7 @@ The following features are the same as normal regexes:
   * Concatenation `abc`
   * Alternation `a|b|c`
   * Groups `(abc)`
-  * `*+?` quantifiers
+  * `*+?` and `{n}` quantifiers
   * Case insensitivity flag
   * Character classes and negated character classes (partially - no ranges, and metachars still need to be escaped)
 
@@ -37,7 +37,7 @@ The following are different from regexes:
 # Features (planned)
   * A "don't move" command
   * Lookaheads/negated lookaheads (but not lookbehinds)
-  * Repetition `X{2,32}`
+  * `{n,}`, `{,n}` and `{n,m}` quantifiers
   * More efficient code!
   * Make `(?_() ... )` not auto-group somehow
   * Backreferences
