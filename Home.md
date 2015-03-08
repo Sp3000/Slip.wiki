@@ -35,6 +35,7 @@ The following are different from regexes:
   * `#`: Toggles the no-move flag, which will match the current square and reset the flag if set, otherwise the next square forwards in the match pointer's direction.
   * Length assert `(?_(<group_num>) <regex> )`: only match `<regex>` if it's the same length as group `<group_num>`
   * Stationary group `(?| <regex> )`: match regex, but reset position after the match (like a lookahead, but matching)
+  * `!` matches a single char but doesn't display
 
 # Features (planned)
   * Lookaheads/negated lookaheads (but not lookbehinds)
