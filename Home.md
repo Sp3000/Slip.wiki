@@ -44,6 +44,7 @@ The following are different from regexes:
   * `(?(<group num>) <yes regex> | <no regex> )`
   * Flag to toggle traversal into empty territory for non-rectangular
   * Non-greedy matching `*?`, `+?`, `{m,n}?`
+  * Match but don't print group
 
 # Design questions
   * Should `#` set or toggle the no-move flag?
