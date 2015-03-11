@@ -42,15 +42,20 @@ The following are different from regexes:
   * Lookaheads/negated lookaheads (but not lookbehinds)
   * More efficient code!
   * Make `(?_() ... )` not auto-group somehow
-  * Backreferences
   * `(?(<group num>) <yes regex> | <no regex> )`
+  * Balancing groups!
   * Flag to toggle traversal into empty territory for non-rectangular
   * Non-greedy matching `*?`, `+?`, `{m,n}?`
   * Match but don't print group
-  * Custom directions
+  * Custom directions?
   * Flood fill?
   * `(?<num>)` and `(?R)`
 
+# Features which will **not** be implemented
+
+  * Lookbehinds - unnecessary due to rotating and lookaheads
+  * Backreferences - doesn't make much sense in 2D
+ 
 # Design questions
   * Should `#` set or toggle the no-move flag?
   * Should group capturing behaviour be changed somehow to accomodate for L-bends?
