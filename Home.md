@@ -34,7 +34,8 @@ The following are different from regexes:
   * `^0 ^1 ^2 ... ^7`: set match pointer direction to N, NE, E, SE ... (going clockwise) respectively. `^8` is a shortcut for `(^0|^1|^2|^3|^4|^5|^6|^7)`, while `^9` is a shortcut for `(^0|^2|^4|^6)`.
   * `$0 $1 $2 ... $7`: anchors for N edge, NE corner, E edge, SE corner etc. `$8` anchors any edge and `$9` anchors any corner.
   * Slip left/slip right `/\`, moving orthongally to the current direction
-  * `#`: Toggles the no-move flag, which will match the current square and reset the flag if set, otherwise the next square forwards in the match pointer's direction.
+  * `#`: No-move: prevent moving after matching next char
+  * `%`: No-slip: prevent next slip command from activating
   * Length assert `(?_(<group_num>) <regex> )`: only match `<regex>` if it's the same length as group `<group_num>`
   * Stationary group `(?| <regex> )`: match regex, but reset position after the match (like a lookahead, but matching)
   * `!` matches a single char but doesn't display
