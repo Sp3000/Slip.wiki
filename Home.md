@@ -15,6 +15,7 @@ Replace `py -3` with `python` or similar, depending on your installation.
 Flags can be one of:
 * `i`: Case insensitive mode
 * `n`: No repeat mode - cannot move over the same square twice
+* `o`: Overlapping matches
 
 # Features (implemented)
 
