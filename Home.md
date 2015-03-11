@@ -1,6 +1,11 @@
 # Introduction
 
-Slip is based on regexes, and is designed to be easy to use. Unfortunately it's very buggy right now though (new language, what can you do?)
+Slip is based on regexes, and is designed to be readable and easy to pick up for people who are familiar with regexes. Unfortunately it's very buggy right now though (new language, what can you do?)
+
+# Updates (12 Mar)
+
+* `%` for no slip
+* `o` overlapping match mode
 
 # Mechanics and details
 
