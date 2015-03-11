@@ -7,10 +7,6 @@ Slip is based on regexes, and is designed to be readable and easy to pick up for
 * `%` for no slip
 * `o` overlapping match mode
 
-# Mechanics and details
-
-*See [Mechanics and details](https://github.com/Sp3000/Slip/wiki/Mechanics-and-details)*
-
 # Running instructions
 
     py -3 regex.txt input.txt <flags>
