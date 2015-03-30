@@ -5,7 +5,7 @@ Slip is based on regexes, and is designed to be readable and easy to pick up for
 # News
 
 ## 30 Mar
-* Output mode flags `FNV`
+* Output mode flags `FNPV`
 * Implementation for matching no longer recursive, but still quite inefficient
 
 ## 12 Mar
