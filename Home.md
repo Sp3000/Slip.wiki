@@ -39,7 +39,7 @@ The following features are the same as normal regexes:
   * Non-capturing groups `(?:abc)` (partially - these still increment the group numbering)
   * `*+?` and `{n} {,n} {n,} {m,n}` quantifiers
   * Case insensitivity flag
-  * Character classes and negated character classes (partially - no ranges, and metachars still need to be escaped)
+  * Character classes and negated character classes
 
 The following are different from regexes:
   * Turn left/turn right 90 degrees `<>`
@@ -51,6 +51,7 @@ The following are different from regexes:
   * Length assert `(?_(<group_num>) <regex> )`: only match `<regex>` if it's the same length as group `<group_num>`
   * Stationary group `(?| <regex> )`: match regex, but reset position after the match (like a lookahead, but matching)
   * `!` matches a single char but doesn't display
+  * `[pos|neg]` character classes which are equivalent to `(?![neg])[pos]`, e.g. `[a-z|aeiou]` matches all lowercase consontants.
 
 # Features (planned)
   * Fix literals/character classes
