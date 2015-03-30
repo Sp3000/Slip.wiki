@@ -5,7 +5,7 @@ Slip is based on regexes, and is designed to be readable and easy to pick up for
 # News
 
 ## 30 Mar
-* `N` flag for number of matches
+* Output mode flags `FNV`
 * Implementation for matching no longer recursive, but still quite inefficient
 
 ## 12 Mar
@@ -23,7 +23,9 @@ Flags can be one of:
 * `i`: Case insensitive mode
 * `n`: No repeat mode - cannot move over the same square twice
 * `o`: Overlapping matches
+* `F`: Output first match only
 * `N`: Change output to only print the number of matches
+* `V`: Verbose output
 
 # Features (implemented)
 
