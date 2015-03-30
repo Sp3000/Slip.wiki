@@ -7,6 +7,7 @@ Slip is based on regexes, and is designed to be readable and easy to pick up for
 ## 30 Mar
 * Output mode flags `FNPV`
 * Implementation for matching no longer recursive, but still quite inefficient
+* Test build has char ranges and `[pos|neg]` char classes
 
 ## 12 Mar
 
