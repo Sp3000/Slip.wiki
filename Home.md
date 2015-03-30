@@ -2,7 +2,13 @@
 
 Slip is based on regexes, and is designed to be readable and easy to pick up for people who are familiar with regexes. Unfortunately it's very buggy right now though (new language, what can you do?)
 
-# Updates (12 Mar)
+# News
+
+## 30 Mar
+* `N` flag for number of matches
+* Implementation for matching no longer recursive, but still quite inefficient
+
+## 12 Mar
 
 * `%` for no slip
 * `o` overlapping match mode
@@ -17,6 +23,7 @@ Flags can be one of:
 * `i`: Case insensitive mode
 * `n`: No repeat mode - cannot move over the same square twice
 * `o`: Overlapping matches
+* `N`: Change output to only print the number of matches
 
 # Features (implemented)
 
