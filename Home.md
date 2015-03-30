@@ -23,9 +23,11 @@ Flags can be one of:
 * `i`: Case insensitive mode
 * `n`: No repeat mode - cannot move over the same square twice
 * `o`: Overlapping matches
-* `F`: Output first match only
-* `N`: Change output to only print the number of matches
-* `V`: Verbose output
+* Output modes
+    * `F`: Output first match only
+    * `N`: Change output to only print the number of matches
+    * `P`: Output the `x,y` coordinate from which each match starts
+    * `V`: Verbose output
 
 # Features (implemented)
 
