@@ -7,7 +7,8 @@ Slip is based on regexes, and is designed to be readable and easy to pick up for
 ## 31 Mar
 
 * Predefined character classes. See below for details.
-* Non-greedy matching `*?` and `+?`
+* Non-greedy matching `*?` and `+?`.
+* Custom anchors, where `$<lowercase>` sets and anchor and `$<uppercase>` matches it.
 
 ## 30 Mar
 * Output mode flags `FNPV`
@@ -70,6 +71,7 @@ The following are different from regexes:
   * Turn left/turn right 90 degrees `<>`
   * `^0 ^1 ^2 ... ^7`: set match pointer direction to N, NE, E, SE ... (going clockwise) respectively. `^8` is a shortcut for `(^0|^1|^2|^3|^4|^5|^6|^7)`, while `^9` is a shortcut for `(^0|^2|^4|^6)`.
   * `$0 $1 $2 ... $7`: anchors for N edge, NE corner, E edge, SE corner etc. `$8` anchors any edge and `$9` anchors any corner.
+  * Custom anchors, where `$<lowercase>` sets an anchor and `$<uppercase>` matches it, e.g. `$a` is paired with `$A`.
   * Slip left/slip right `/\`, moving orthongally to the current direction
   * `#`: No-move: prevent moving after matching next char
   * `%`: No-slip: prevent next slip command from activating
