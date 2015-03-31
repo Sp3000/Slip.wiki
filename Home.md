@@ -7,7 +7,7 @@ Slip is based on regexes, and is designed to be readable and easy to pick up for
 ## 31 Mar
 
 * Predefined character classes. See below for details.
-* Non-greedy matching `*?` and `+?`.
+* Lazy quantifiers
 * Custom anchors, where `$<lowercase>` sets and anchor and `$<uppercase>` matches it.
 
 ## 30 Mar
@@ -62,7 +62,7 @@ The following features are the same as normal regexes:
   * Alternation `a|b|c`
   * Groups `(abc)`
   * Non-capturing groups `(?:abc)` (partially - these still increment the group numbering)
-  * `*+?` and `{n} {,n} {n,} {m,n}` quantifiers. Non-greedy for `*+` has been implemented, but not `{}`.
+  * `*+?` and `{n} {,n} {n,} {m,n}` quantifiers, as well as their lazy counterparts.
   * Case insensitivity flag
   * Character classes and negated character classes
   * Predefined character classes
