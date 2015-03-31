@@ -7,6 +7,7 @@ Slip is based on regexes, and is designed to be readable and easy to pick up for
 ## 31 Mar
 
 * Predefined character classes. See below for details.
+* Non-greedy matching `*?` and `+?`
 
 ## 30 Mar
 * Output mode flags `FNPV`
@@ -60,7 +61,7 @@ The following features are the same as normal regexes:
   * Alternation `a|b|c`
   * Groups `(abc)`
   * Non-capturing groups `(?:abc)` (partially - these still increment the group numbering)
-  * `*+?` and `{n} {,n} {n,} {m,n}` quantifiers
+  * `*+?` and `{n} {,n} {n,} {m,n}` quantifiers. Non-greedy for `*+` has been implemented, but not `{}`.
   * Case insensitivity flag
   * Character classes and negated character classes
   * Predefined character classes
