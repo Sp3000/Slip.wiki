@@ -6,7 +6,7 @@ Slip is based on regexes, and is designed to be readable and easy to pick up for
 
 ## 31 Mar
 
-* Predefined character classes
+* Predefined character classes. See below for details.
 
 ## 30 Mar
 * Output mode flags `FNPV`
