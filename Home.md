@@ -4,6 +4,10 @@ Slip is based on regexes, and is designed to be readable and easy to pick up for
 
 # News
 
+## 31 Mar
+
+* Predefined character classes
+
 ## 30 Mar
 * Output mode flags `FNPV`
 * Implementation for matching no longer recursive, but still quite inefficient
@@ -86,6 +90,7 @@ The following are different from regexes:
   * Custom directions?
   * Flood fill?
   * `(?<num>)` and `(?R)`
+  * `m` flag for maximal matches only, i.e. those which aren't subsets of other matches
 
 # Features which will **not** be implemented
 
