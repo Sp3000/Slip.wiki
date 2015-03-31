@@ -94,6 +94,7 @@ The following are different from regexes:
   * Flood fill?
   * `(?<num>)` and `(?R)`
   * `m` flag for maximal matches only, i.e. those which aren't subsets of other matches
+  * Allowing for pattern reuse
 
 # Features which will **not** be implemented
 
