@@ -47,7 +47,7 @@ Slip has the following predefined character classes:
 * `` `w ``: Word character (a-zA-Z0-9_)
 * `` `y ``: Vowel with y (upper/lowercase)
 
-Note that `b` for word boundary is not yet implemented. Using the corresponding uppercase character matched the negation, e.g. `` `D `` for any char that's not a digit.
+Note that `b` for word boundary is not yet implemented. Using the corresponding uppercase character matches the negation, e.g. `` `D `` for any char that's not a digit.
 
 # Features (implemented)
 
