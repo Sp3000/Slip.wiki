@@ -30,6 +30,25 @@ Flags can be one of:
     * `P`: Output the `x,y` coordinate from which each match starts
     * `V`: Verbose output
 
+# Predefined character classes
+
+Slip has the following predefined character classes:
+
+* `` `a ``: Alphabetical (uppercase/lowercase letter)
+* `` `c ``: Consonant (upper/lowercase)
+* `` `d ``: Digit (0-9)
+* `` `h ``: Hexdigit (0-9a-fA-F)
+* `` `l ``: Lowercase letter
+* `` `o ``: Octdigit (0-7)
+* `` `p ``: Punctuation
+* `` `s ``: Whitespace (but not newlines)
+* `` `u ``: Uppercase letter
+* `` `v ``: Vowel (upper/lowercase)
+* `` `w ``: Word character (a-zA-Z0-9_)
+* `` `y ``: Vowel with y (upper/lowercase)
+
+Note that `b` for word boundary is not yet implemented. Using the corresponding uppercase character matched the negation, e.g. `` `D `` for any char that's not a digit.
+
 # Features (implemented)
 
 The following features are the same as normal regexes:
@@ -40,6 +59,7 @@ The following features are the same as normal regexes:
   * `*+?` and `{n} {,n} {n,} {m,n}` quantifiers
   * Case insensitivity flag
   * Character classes and negated character classes
+  * Predefined character classes
 
 The following are different from regexes:
   * Turn left/turn right 90 degrees `<>`
@@ -54,7 +74,7 @@ The following are different from regexes:
   * `[pos|neg]` character classes which are equivalent to `(?![neg])[pos]`, e.g. `[a-z|aeiou]` matches all lowercase consontants.
 
 # Features (planned)
-  * Fix literals/character classes
+  * Fix literals/character classes (partially complete)
   * Lookaheads/negated lookaheads (but not lookbehinds)
   * More efficient code!
   * Make `(?_() ... )` not auto-group somehow
