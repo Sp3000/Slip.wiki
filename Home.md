@@ -88,13 +88,11 @@ The following are different from regexes:
   * `(?(<group num>) <yes regex> | <no regex> )`
   * Balancing groups!
   * Flag to toggle traversal into empty territory for non-rectangular
-  * Non-greedy matching `*?`, `+?`, `{m,n}?`
   * Match but don't print group
   * Custom directions?
   * Flood fill?
-  * `(?<num>)` and `(?R)`
+  * `(?<num>)` and `(?R)` for pattern reuse
   * `m` flag for maximal matches only, i.e. those which aren't subsets of other matches
-  * Allowing for pattern reuse
 
 # Features which will **not** be implemented
 
