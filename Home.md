@@ -1,6 +1,6 @@
 # Introduction
 
-Slip is based on regexes, and is designed to be readable and easy to pick up for people who are familiar with regexes. Unfortunately it's very buggy right now though (new language, what can you do?)
+Slip is based on regexes, and is designed to be readable and easy to pick up for people who are familiar with regexes. There's a few bugs here and there and the code's not that efficient currently, but I'm working on that :)
 
 # News
 
