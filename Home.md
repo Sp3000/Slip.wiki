@@ -94,3 +94,4 @@ The following are different from regexes:
   * `(?<num>)` and `(?R)` for pattern reuse
   * `m` flag for maximal matches only, i.e. those which aren't subsets of other matches
   * More directional options, each `^T` for turn left/right, `^V` for `(^0|^4)`
+  * `g` flag to output groups for debugging
