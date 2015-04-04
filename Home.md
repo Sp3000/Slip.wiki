@@ -10,6 +10,7 @@ Slip is based on regexes, and is designed to be readable and easy to pick up for
 * `,:;` and `(?,) (?:) (?;)` no match/no disp single char and groups
 * Major syntax changes and flag changes
 * `$^` anchor
+* `^T` for `(<|>)`
 
 ## 31 Mar
 
@@ -79,6 +80,7 @@ Note that `b` for word boundary is not yet implemented. Using the corresponding 
 ### Movement
 
   * `<`, `>`: Turn left/turn right 90 degrees
+      * `^T` is a shortcut for `(<|>)`
   * `^0`, `^1`, `^2`, ... ,`^7`: Set the match pointer's direction to N, NE, E, SE ... (going clockwise) respectively.
       * `^*` is a shortcut for `(^0|^1|^2|^3|^4|^5|^6|^7)`
       * `^+` is a shortcut for `(^0|^2|^4|^6)`
