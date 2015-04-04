@@ -72,7 +72,7 @@ Note that `b` for word boundary is not yet implemented. Using the corresponding 
   * Non-capturing groups `(?:abc)`
   * `*+?` and `{n} {,n} {n,} {m,n}` quantifiers, as well as their lazy counterparts.
   * Case insensitivity flag
-  * Character classes and negated character classes
+  * Character classes and negated character classes (mostly implemented - some chars still need escaping inside)
   * Predefined character classes
 
 ## Other features
