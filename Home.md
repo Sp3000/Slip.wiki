@@ -9,6 +9,7 @@ Slip is based on regexes, and is designed to be readable and easy to pick up for
 * Efficiency update, complete internal reimplementation, so there may be bugs
 * `,:;` and `(?,) (?:) (?;)` no match/no disp single char and groups
 * Major syntax changes and flag changes
+* `$^` anchor
 
 ## 31 Mar
 
@@ -90,7 +91,8 @@ Note that `b` for word boundary is not yet implemented. Using the corresponding 
       * `$*` anchors any corner (*not* edges or corners, which makes no sense)
       * `$+` anchors any edge
   * `$<lowercase>`: Set a custom anchor
-  * `$<uppercase>`: Match a customer anchor of the corresponding lowercase
+  * `$<uppercase>`: Match a custom anchor of the corresponding lowercase
+  * `$^`: Match if the next movement would put the match pointer out of bounds (ignoring the no-move flag)
   
 ### Extended regex features
   * `(?_(<group_num>) <regex> )`: Length assert. Only match `<regex>` if it's the same length as group `<group_num>`
