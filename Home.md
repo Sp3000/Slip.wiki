@@ -123,3 +123,4 @@ Note that `b` for word boundary is not yet implemented. Using the corresponding 
   * More directional options, each `^T` for turn left/right, `^V` for `(^0|^4)`
   * `g` flag to output groups for debugging
   * Addition and subtraction of lengths for length assert
+  * Position set/position reset like Golfish
