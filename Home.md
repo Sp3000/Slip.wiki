@@ -6,6 +6,10 @@ Slip is based on regexes, and is designed to be readable and easy to pick up for
 
 # News
 
+## Next update
+
+* `r` no-repeat flag will be renamed to `e` for exclusive to make way for `r`ectangular padding mode.
+
 ## 5 Apr
 
 * <b>Now with an [online interpreter](https://slip-online.herokuapp.com/)!
