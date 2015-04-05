@@ -128,3 +128,4 @@ Note that `b` for word boundary is not yet implemented. Using the corresponding 
   * `g` flag to output groups for debugging
   * Addition and subtraction of lengths for length assert
   * Position set/position reset like Golfish
+  * `^!` for inverted mode to reflect `<>/\`
