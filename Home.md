@@ -2,10 +2,13 @@
 
 Slip is based on regexes, and is designed to be readable and easy to pick up for people who are familiar with regexes. Feel free to submit a ticket if you find any bugs :)
 
+[Online interpreter here](https://slip-online.herokuapp.com/).
+
 # News
 
 ## 5 Apr
 
+* <b>Now with an [online interpreter](https://slip-online.herokuapp.com/)!
 * Efficiency update, complete internal reimplementation, so there may be bugs
 * `,:;` and `(?,) (?:) (?;)` no match/no disp single char and groups
 * Major syntax changes and flag changes
