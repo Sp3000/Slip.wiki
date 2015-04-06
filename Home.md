@@ -18,6 +18,7 @@ Slip is based on regexes, and is designed to be readable and easy to pick up for
 * Major syntax changes and flag changes
 * `$^` anchor
 * `^T` for `(<|>)`
+* Recursive regexes (partially working)
 
 ## 31 Mar
 
