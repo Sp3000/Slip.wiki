@@ -115,7 +115,7 @@ Note that `b` for word boundary is not yet implemented. Using the corresponding 
       * `;`: Don't match, don't display (i.e. move pointer forward)
   * `(?, <regex>)`, `(?: <regex>)`, `(?; <regex>)`: Group versions of the above commands. Note that `(?:)` is just a standard non-capturing group. Only `(?,)` increases group numbering.
 
-# Features (planned)
+# Features (planned/idea list)
   * Fix literals/character classes (partially complete)
   * Lookaheads/negated lookaheads (but not lookbehinds)
   * Even more efficient code!
@@ -133,3 +133,4 @@ Note that `b` for word boundary is not yet implemented. Using the corresponding 
   * `^!` for inverted mode to reflect `<>/\`
   * `a` flag for match all if match found
   * More relative direction operators - `<>` but rotate 45 degrees, reflect direction, get current direction?
+  * `v` flag which allows taking input which can be insert the code before it is run (!), e.g. `a{&0}` puts the first input integer inside, e.g. `5 -> a{5}` and that is run. 
