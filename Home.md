@@ -132,3 +132,4 @@ Note that `b` for word boundary is not yet implemented. Using the corresponding 
   * Position set/position reset like Golfish
   * `^!` for inverted mode to reflect `<>/\`
   * `a` flag for match all if match found
+  * More relative direction operators - `<>` but rotate 45 degrees, reflect direction, get current direction?
