@@ -133,4 +133,6 @@ Note that `b` for word boundary is not yet implemented. Using the corresponding 
   * `^!` for inverted mode to reflect `<>/\`
   * `a` flag for match all if match found
   * More relative direction operators - `<>` but rotate 45 degrees, reflect direction, get current direction?
-  * `v` flag which allows taking input which can be insert the code before it is run (!), e.g. `a{&0}` puts the first input integer inside, e.g. `5 -> a{5}` and that is run. 
+  * `v` flag which allows taking input which can be insert the code before it is run (!), e.g. `a{&0}` puts the first input integer inside, e.g. `5 -> a{5}` and that is run.
+  * Template matching
+  * Output templates
