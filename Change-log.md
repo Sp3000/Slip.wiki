@@ -1,4 +1,5 @@
-0.5 -> 0.5.5
+0.5 to 0.5.5
+---
 
 * Fixed bug which had `$+` and `$*` the wrong way around
 * Added `g` flag for padding input to a rectangle (exact letter for flag may change)
