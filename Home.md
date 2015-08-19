@@ -10,6 +10,7 @@ Slip is based on regexes, and is designed to be readable and easy to pick up for
 
 * `r` no-repeat flag will be renamed to `e` for exclusive to make way for `r`ectangular padding mode.
 * Fix capturing behaviour of recursive regexes and non-capturing groups
+* Fix `?` behaviour for`^+` and `^*` to use BFS
 
 ## 5 Apr
 
