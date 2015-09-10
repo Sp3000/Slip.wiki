@@ -8,4 +8,10 @@ To do: Check recursion numbering
 
     #.
 
-No-move, then match current char to push it to stack. Need write with advance cycling and write without advancing cycling?
+No-move, then match current char to push it to stack. Need write with pop and write without pop.
+
+# What if groups were stacks?
+
+* Can use for balancing groups
+* Can use for writing chars - need command for selecting group to operate on?
+* `(?_(n) ... )` can check length of stack
