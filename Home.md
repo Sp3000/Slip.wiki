@@ -137,3 +137,4 @@ Note that `b` for word boundary is not yet implemented. Using the corresponding 
   * `v` flag which allows taking input which can be insert the code before it is run (!), e.g. `a{&0}` puts the first input integer inside, e.g. `5 -> a{5}` and that is run.
   * Template matching
   * Output templates
+  * Specifically designate matched cells as no-repeat, possibly with an associated direction
