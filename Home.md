@@ -138,3 +138,4 @@ Note that `b` for word boundary is not yet implemented. Using the corresponding 
   * Template matching
   * Output templates
   * Specifically designate matched cells as no-repeat, possibly with an associated direction
+  * Change default to `n`? Specify separator for other mode? (default `\n\n`)
